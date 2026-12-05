@@ -14,6 +14,16 @@
 
 I develop AI and scientific computing methods at the intersection of mathematics, machine learning and engineering. My background spans 10+ years of research and engineering, technical leadership, multidisciplinary R&D, and the development of numerical algorithms and intelligent systems.
 
+<!-- PROFILE_STATS:START -->
+## Open-source impact
+
+| ⭐ Total stars received | Public repositories | Most-starred repository |
+| :---: | :---: | :---: |
+| **[58](https://github.com/shahab199271?tab=repositories&sort=stargazers)** | **[17](https://github.com/shahab199271?tab=repositories)** | **[11 stars](https://github.com/shahab199271/Modeling-and-Simulation-of-an-Autonomous-Underwater-Vehicle--Matlab-and-Python)** |
+
+<sub>Source: <a href="https://api.github.com/users/shahab199271/repos?type=owner&amp;per_page=100">GitHub REST API</a> · <a href="https://github.com/shahab199271/shahab199271/actions/workflows/profile-stats.yml">Automated updates via GitHub Actions</a> · Stars summed across public repositories owned by this account.</sub>
+<!-- PROFILE_STATS:END -->
+
 ## Selected projects
 
 | Project | Research & engineering focus |
