@@ -18,7 +18,8 @@ class ProfileStatsTests(unittest.TestCase):
         ])
         self.assertIn("[18](https://github.com/example?tab=repositories&sort=stargazers)", block)
         self.assertIn("[2](https://github.com/example?tab=repositories)", block)
-        self.assertIn("[11 stars](https://github.com/example/repo-1)", block)
+        self.assertNotIn("Most-starred repository", block)
+        self.assertNotIn("repo-1", block)
 
     def test_deterministic_and_preserves_surrounding_content(self):
         repos = [repository(1, 3), repository(2, 5)]

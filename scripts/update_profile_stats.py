@@ -19,22 +19,19 @@ def render(owner, repositories):
     if any(type(repo["stargazers_count"]) is not int or repo["stargazers_count"] < 0
            for repo in repos):
         raise ValueError("Invalid stargazer count")
-    repos.sort(key=lambda repo: (-repo["stargazers_count"], repo["name"].lower()))
     stars = sum(repo["stargazers_count"] for repo in repos)
     profile = f"https://github.com/{owner}"
-    top = (f"**[{repos[0]['stargazers_count']} stars]({repos[0]['html_url']})**"
-           if repos else "—")
     return "\n".join([
         START,
         "## Open-source impact",
         "",
-        "| ⭐ Total stars received | Public repositories | Most-starred repository |",
-        "| :---: | :---: | :---: |",
+        "| ⭐ Total stars received | Public repositories |",
+        "| :---: | :---: |",
         f"| **[{stars}]({profile}?tab=repositories&sort=stargazers)** | "
-        f"**[{len(repos)}]({profile}?tab=repositories)** | {top} |",
+        f"**[{len(repos)}]({profile}?tab=repositories)** |",
         "",
         f'<sub>Source: <a href="https://api.github.com/users/{owner}/repos?type=owner&amp;per_page=100">GitHub REST API</a> · '
-        f'<a href="{profile}/{owner}/actions/workflows/profile-stats.yml">Automated updates via GitHub Actions</a> · '
+        f'<a href="{profile}/{owner}/actions/workflows/profile-stats.yml">Weekly updates via GitHub Actions</a> · '
         "Stars summed across public repositories owned by this account.</sub>",
         END,
     ])
