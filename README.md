@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shahab-alaedin-baloochi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-  <a href="https://scholar.google.com/citations?user=feD9LXcAAAAJ&amp;hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-2E7D32?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?hl=en&amp;user=feD9LXcAAAAJ&amp;view_op=list_works&amp;sortby=pubdate"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-2E7D32?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white"></a>
   <a href="https://shahab199271.github.io/"><img alt="Personal Website" src="https://img.shields.io/badge/Personal%20Website-C62828?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC41IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME00LjUgNi41aDE1TTQuNSAxNy41aDE1Ii8%2BPC9zdmc%2B"></a>
 </p>
 
