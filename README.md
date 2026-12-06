@@ -40,7 +40,7 @@ I develop AI and scientific computing methods at the intersection of mathematics
 
 | Research area | Focus |
 | :--- | :--- |
-| **Molecular Property Prediction for Drug Discovery** | E(3)-invariant message-passing GNNs, molecular geometry and QM9 property prediction. |
+| **[Molecular Property Prediction for Drug Discovery](https://github.com/shahab199271/Equivariant-GNN-Molecular-Learning)** | E(3)-invariant message-passing GNNs, molecular geometry and QM9 property prediction. |
 | **LLM-Powered Assistive Communication** | Deployed retrieval and reranking pipelines, RAG, semantic embeddings, hybrid search and personalized communication. |
 | **Biomedical AI & Computational Neuroscience** | EEG signal processing, functional connectivity, cognitive workload classification and emotion recognition research. |
 | **Self-Supervised 3D Learning** | Ongoing research on topology-aware representations, structured partial views and label-efficient point-cloud learning. |
