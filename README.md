@@ -27,22 +27,22 @@ I develop AI and scientific computing methods at the intersection of applied mat
 <sub>Source: <a href="https://api.github.com/users/shahab199271/repos?type=owner&amp;per_page=100">GitHub REST API</a> · <a href="https://github.com/shahab199271/shahab199271/actions/workflows/profile-stats.yml">Weekly updates via GitHub Actions</a> · Stars summed across public repositories owned by this account.</sub>
 <!-- PROFILE_STATS:END -->
 
-## Selected projects
+## Featured projects
 
 | Project | Research & engineering focus |
 | :--- | :--- |
-| **[NeuroForge-AI](https://github.com/shahab199271/NeuroForge-AI)** | LLM infrastructure, Triton GPU kernels, INT4/INT8 quantization, numerical validation and inference optimization. |
-| **[Occlusion-Robust TLS Stem Detection](https://github.com/shahab199271/occlusion-robust-tls-stem-detection)** | 3D point-cloud segmentation, EdgeConv GNNs, geometric features and occlusion robustness. |
+| **[NeuroForge-AI](https://github.com/shahab199271/NeuroForge-AI)** | GPU kernel engineering, LLM adaptation, multimodal emotion research, quantization and inference optimization. |
+| **[Equivariant GNN Molecular Learning](https://github.com/shahab199271/Equivariant-GNN-Molecular-Learning)** | Molecular AI, symmetry-preserving geometric deep learning, molecular graph networks and QM9 property prediction. |
+| **[Occlusion-Robust TLS Stem Detection](https://github.com/shahab199271/occlusion-robust-tls-stem-detection)** | 3D point-cloud segmentation, LiDAR, EdgeConv GNNs, geometric features and occlusion robustness. |
 | **[Hidden Fluid Mechanics](https://github.com/shahab199271/Machine-learning-fluid-flow-Hidden-fluid-mechanics)** | Scientific machine learning for velocity and pressure field inference from flow visualization. |
 | **[Physics-Informed Deep Learning](https://github.com/shahab199271/Deep-learning-framework-for-Physics-informed)** | Physics-informed neural networks, nonlinear PDEs and data-driven scientific computing. |
 | **[Autonomous Underwater Vehicles](https://github.com/shahab199271/Modeling-and-Simulation-of-an-Autonomous-Underwater-Vehicle--Matlab-and-Python)** | Six-degree-of-freedom dynamics, simulation, navigation and feedback control. |
-| **[AI-Based Autonomous Mobile Robot](https://github.com/shahab199271/AI-based-autonomous-mobile-robot)** | Intelligent robotics, deep learning, control and virtual simulation. |
 
 ## Additional research & applied AI
 
 | Research area | Focus |
 | :--- | :--- |
-| **[Molecular Property Prediction for Drug Discovery](https://github.com/shahab199271/Equivariant-GNN-Molecular-Learning)** | E(3)-invariant message-passing GNNs, molecular geometry and QM9 property prediction. |
+| **[AI-Based Autonomous Mobile Robot](https://github.com/shahab199271/AI-based-autonomous-mobile-robot)** | Intelligent robotics, deep learning, control and virtual simulation. |
 | **LLM-Powered Assistive Communication** | Deployed retrieval and reranking pipelines, RAG, semantic embeddings, hybrid search and personalized communication. |
 | **Biomedical AI & Computational Neuroscience** | EEG signal processing, functional connectivity, cognitive workload classification and emotion recognition research. |
 | **Self-Supervised 3D Learning** | Ongoing research on topology-aware representations, structured partial views and label-efficient point-cloud learning. |
