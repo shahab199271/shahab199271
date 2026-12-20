@@ -13,8 +13,12 @@
   <a href="https://shahab199271.github.io/"><img alt="Personal Website" src="https://img.shields.io/badge/Personal%20Website-C62828?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC41IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME00LjUgNi41aDE1TTQuNSAxNy41aDE1Ii8%2BPC9zdmc%2B"></a>
 </p>
 
-<p align="justify">
-I develop AI and scientific computing methods at the intersection of applied mathematics, machine learning, and engineering. My research focuses on geometric deep learning, graph neural networks, 3D computer vision, and physics-informed machine learning. My technical expertise spans large language models, high-performance computing, GPU programming, numerical optimization, and scalable software engineering. With 10+ years of combined research and engineering experience, my background encompasses technical leadership and multidisciplinary R&amp;D in robotics, mechanical engineering, and software engineering, as well as the development of intelligent systems for scientific and industrial applications.
+<p align="left" dir="ltr">
+I develop AI systems and scientific computing methods at the intersection of applied mathematics, machine learning, and engineering. My expertise spans LLM engineering, agentic AI, retrieval-augmented generation (RAG), geometric deep learning, graph neural networks, 3D computer vision, and physics-informed machine learning, complemented by GPU programming and optimization, high-performance computing (HPC), numerical optimization, and scalable software engineering.
+</p>
+
+<p align="left" dir="ltr">
+With over 10 years of combined research and engineering experience, my background encompasses technical leadership and multidisciplinary R&amp;D in robotics, mechanical engineering, healthcare AI, and the development and deployment of intelligent systems for scientific and industrial applications.
 </p>
 
 <!-- PROFILE_STATS:START -->
