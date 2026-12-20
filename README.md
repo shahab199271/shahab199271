@@ -14,7 +14,7 @@
 </p>
 
 <p align="justify" dir="ltr">
-I develop AI systems and scientific computing methods at the intersection of applied mathematics, machine learning, and engineering. My expertise spans LLM engineering, agentic AI, retrieval-augmented generation (RAG), geometric deep learning, graph neural networks, 3D computer vision, and physics-informed machine learning, complemented by GPU programming and optimization, high-performance computing (HPC), numerical optimization, and scalable software engineering.
+I develop AI systems and scientific computing methods at the intersection of applied mathematics, machine learning, and engineering. My expertise spans LLM engineering, agentic AI, retrieval-augmented generation (RAG), LLM evaluation, multimodal AI, geometric deep learning, graph neural networks, 3D computer vision, and physics-informed machine learning, complemented by GPU programming, custom kernel development (CUDA and Triton), GPU performance optimization, distributed computing, high-performance computing (HPC), numerical optimization, and scalable software engineering.
 </p>
 
 <p align="justify" dir="ltr">
