@@ -54,7 +54,46 @@ With over 10 years of combined research and engineering experience, my backgroun
 ## Technical expertise
 
 <p align="center">
-<strong>Programming & Scientific Software</strong><br>
+<strong>LLM Engineering &amp; Agentic AI</strong><br>
+<img alt="Agentic AI" src="https://img.shields.io/badge/Agentic%20AI-156D83?style=flat-square">
+<img alt="LLM Evaluation" src="https://img.shields.io/badge/LLM%20Evaluation-156D83?style=flat-square">
+<img alt="Multimodal AI" src="https://img.shields.io/badge/Multimodal%20AI-156D83?style=flat-square">
+<img alt="Function Calling" src="https://img.shields.io/badge/Function%20Calling-156D83?style=flat-square">
+<img alt="Reranking" src="https://img.shields.io/badge/Reranking-156D83?style=flat-square">
+<img alt="Vector Search" src="https://img.shields.io/badge/Vector%20Search-156D83?style=flat-square">
+<img alt="Context Management" src="https://img.shields.io/badge/Context%20Management-156D83?style=flat-square">
+<img alt="RAG" src="https://img.shields.io/badge/RAG-156D83?style=flat-square">
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white">
+<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-376A65?style=flat-square">
+<img alt="LoRA" src="https://img.shields.io/badge/LoRA-7452A8?style=flat-square">
+<img alt="QLoRA" src="https://img.shields.io/badge/QLoRA-604596?style=flat-square">
+<img alt="Hybrid Retrieval" src="https://img.shields.io/badge/Hybrid%20Retrieval-1A7180?style=flat-square">
+<img alt="Knowledge Distillation" src="https://img.shields.io/badge/Knowledge%20Distillation-4D648D?style=flat-square">
+</p>
+
+<p align="center">
+<strong>GPU Programming, Optimization &amp; HPC</strong><br>
+<img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&amp;logo=nvidia&amp;logoColor=white">
+<img alt="Triton" src="https://img.shields.io/badge/Triton-3B54A0?style=flat-square">
+<img alt="TensorRT" src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&amp;logo=nvidia&amp;logoColor=white">
+<img alt="Slurm" src="https://img.shields.io/badge/Slurm-087C94?style=flat-square">
+<img alt="LUMI HPC" src="https://img.shields.io/badge/LUMI%20HPC-166D63?style=flat-square">
+<img alt="CSC" src="https://img.shields.io/badge/CSC-165D78?style=flat-square">
+<img alt="Roihu" src="https://img.shields.io/badge/Roihu-166D63?style=flat-square">
+<img alt="spconv" src="https://img.shields.io/badge/spconv-305A88?style=flat-square">
+<img alt="MinkowskiEngine" src="https://img.shields.io/badge/MinkowskiEngine-305A88?style=flat-square">
+<img alt="Mixed Precision" src="https://img.shields.io/badge/Mixed%20Precision-527333?style=flat-square">
+<img alt="Distributed Training" src="https://img.shields.io/badge/Distributed%20Training-527333?style=flat-square">
+<img alt="GPU Kernel Development" src="https://img.shields.io/badge/GPU%20Kernel%20Development-527333?style=flat-square">
+<img alt="AMD ROCm" src="https://img.shields.io/badge/AMD%20ROCm-527333?style=flat-square">
+<img alt="INT4/INT8 Quantization" src="https://img.shields.io/badge/INT4%2FINT8%20Quantization-527333?style=flat-square">
+<img alt="Inference Optimization" src="https://img.shields.io/badge/Inference%20Optimization-527333?style=flat-square">
+<img alt="Parallel Computing" src="https://img.shields.io/badge/Parallel%20Computing-527333?style=flat-square">
+<img alt="GPU Profiling" src="https://img.shields.io/badge/GPU%20Profiling-527333?style=flat-square">
+</p>
+
+<p align="center">
+<strong>Programming &amp; Scientific Software</strong><br>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white">
 <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-A84B25?style=flat-square">
@@ -69,7 +108,7 @@ With over 10 years of combined research and engineering experience, my backgroun
 </p>
 
 <p align="center">
-<strong>Deep Learning & Geometric AI</strong><br>
+<strong>Deep Learning &amp; Geometric AI</strong><br>
 <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white">
 <img alt="PyG" src="https://img.shields.io/badge/PyG-3C2179?style=flat-square&amp;logo=pyg&amp;logoColor=white">
 <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white">
@@ -82,33 +121,7 @@ With over 10 years of combined research and engineering experience, my backgroun
 </p>
 
 <p align="center">
-<strong>LLMs & Generative AI</strong><br>
-<img alt="RAG" src="https://img.shields.io/badge/RAG-156D83?style=flat-square">
-<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white">
-<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-376A65?style=flat-square">
-<img alt="LoRA" src="https://img.shields.io/badge/LoRA-7452A8?style=flat-square">
-<img alt="QLoRA" src="https://img.shields.io/badge/QLoRA-604596?style=flat-square">
-<img alt="Hybrid Retrieval" src="https://img.shields.io/badge/Hybrid%20Retrieval-1A7180?style=flat-square">
-<img alt="Knowledge Distillation" src="https://img.shields.io/badge/Knowledge%20Distillation-4D648D?style=flat-square">
-</p>
-
-<p align="center">
-<strong>GPU Programming & HPC</strong><br>
-<img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&amp;logo=nvidia&amp;logoColor=white">
-<img alt="Triton" src="https://img.shields.io/badge/Triton-3B54A0?style=flat-square">
-<img alt="TensorRT" src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&amp;logo=nvidia&amp;logoColor=white">
-<img alt="Slurm" src="https://img.shields.io/badge/Slurm-087C94?style=flat-square">
-<img alt="LUMI HPC" src="https://img.shields.io/badge/LUMI%20HPC-166D63?style=flat-square">
-<img alt="CSC" src="https://img.shields.io/badge/CSC-165D78?style=flat-square">
-<img alt="Roihu" src="https://img.shields.io/badge/Roihu-166D63?style=flat-square">
-<img alt="spconv" src="https://img.shields.io/badge/spconv-305A88?style=flat-square">
-<img alt="MinkowskiEngine" src="https://img.shields.io/badge/MinkowskiEngine-305A88?style=flat-square">
-<img alt="Mixed Precision" src="https://img.shields.io/badge/Mixed%20Precision-527333?style=flat-square">
-<img alt="Distributed Training" src="https://img.shields.io/badge/Distributed%20Training-527333?style=flat-square">
-</p>
-
-<p align="center">
-<strong>3D Computer Vision & Robotics</strong><br>
+<strong>3D Computer Vision &amp; Robotics</strong><br>
 <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white">
 <img alt="Open3D" src="https://img.shields.io/badge/Open3D-226A91?style=flat-square">
 <img alt="YOLO" src="https://img.shields.io/badge/YOLO-155DFC?style=flat-square">
@@ -121,7 +134,7 @@ With over 10 years of combined research and engineering experience, my backgroun
 </p>
 
 <p align="center">
-<strong>Scientific ML & Mechanical Engineering</strong><br>
+<strong>Scientific ML &amp; Mechanical Engineering</strong><br>
 <img alt="OpenFOAM" src="https://img.shields.io/badge/OpenFOAM-2D6C96?style=flat-square">
 <img alt="PINNs" src="https://img.shields.io/badge/PINNs-235F87?style=flat-square">
 <img alt="Inverse Problems" src="https://img.shields.io/badge/Inverse%20Problems-235F87?style=flat-square">
@@ -129,10 +142,25 @@ With over 10 years of combined research and engineering experience, my backgroun
 <img alt="SolidWorks" src="https://img.shields.io/badge/SolidWorks-B72D36?style=flat-square">
 <img alt="ANSYS" src="https://img.shields.io/badge/ANSYS-BF8512?style=flat-square&amp;logo=ansys&amp;logoColor=white">
 <img alt="COMSOL" src="https://img.shields.io/badge/COMSOL-295A97?style=flat-square">
+<img alt="CFD" src="https://img.shields.io/badge/CFD-235F87?style=flat-square">
+<img alt="FEA" src="https://img.shields.io/badge/FEA-235F87?style=flat-square">
+<img alt="Numerical Methods" src="https://img.shields.io/badge/Numerical%20Methods-235F87?style=flat-square">
+<img alt="PDEs" src="https://img.shields.io/badge/PDEs-235F87?style=flat-square">
+<img alt="CATIA" src="https://img.shields.io/badge/CATIA-235F87?style=flat-square">
+<img alt="Multiphysics Simulation" src="https://img.shields.io/badge/Multiphysics%20Simulation-235F87?style=flat-square">
 </p>
 
 <p align="center">
-<strong>MLOps, Cloud & Software Engineering</strong><br>
+<strong>Healthcare &amp; Biomedical AI</strong><br>
+<img alt="Biomedical AI" src="https://img.shields.io/badge/Biomedical%20AI-6754A1?style=flat-square">
+<img alt="EEG Signal Processing" src="https://img.shields.io/badge/EEG%20Signal%20Processing-6754A1?style=flat-square">
+<img alt="Computational Neuroscience" src="https://img.shields.io/badge/Computational%20Neuroscience-6754A1?style=flat-square">
+<img alt="Medical Robotics" src="https://img.shields.io/badge/Medical%20Robotics-6754A1?style=flat-square">
+<img alt="Assistive Communication" src="https://img.shields.io/badge/Assistive%20Communication-6754A1?style=flat-square">
+</p>
+
+<p align="center">
+<strong>MLOps, Cloud &amp; Software Engineering</strong><br>
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white">
 <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
@@ -147,7 +175,7 @@ With over 10 years of combined research and engineering experience, my backgroun
 </p>
 
 <p align="center">
-<strong>Geospatial AI & Remote Sensing</strong><br>
+<strong>Geospatial AI &amp; Remote Sensing</strong><br>
 <img alt="QGIS" src="https://img.shields.io/badge/QGIS-589632?style=flat-square&amp;logo=qgis&amp;logoColor=white">
 <img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS%20Pro-2C7AC3?style=flat-square&amp;logo=arcgis&amp;logoColor=white">
 <img alt="Google Earth Engine" src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat-square">
