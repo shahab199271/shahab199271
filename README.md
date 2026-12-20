@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.jpg" alt="Shahab Baloochi — AI/ML Research Engineer. Applied mathematics, scientific AI, engineering, GPU programming, molecular AI, 3D computer vision, biomedical AI and robotics." width="100%">
+  <img src="assets/profile-hero.jpg" alt="Mathematician — AI &amp; Engineering. LLM engineering, agentic AI, molecular AI, 3D computer vision, biomedical AI, scientific machine learning, GPU kernel engineering, HPC, robotics and mechanical engineering." width="100%">
 </p>
 
 <p align="center">
