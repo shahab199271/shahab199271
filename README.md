@@ -184,9 +184,3 @@ With over 10 years of combined research and engineering experience, my backgroun
 <img alt="SAR Analysis" src="https://img.shields.io/badge/SAR%20Analysis-3F6574?style=flat-square">
 <img alt="Hyperspectral Imaging" src="https://img.shields.io/badge/Hyperspectral%20Imaging-3F6574?style=flat-square">
 </p>
-
-**Research & engineering:** Geometric Deep Learning · Graph Neural Networks · LLMs & Foundation Models · 3D Computer Vision · GPU Programming & Optimization · High-Performance Computing · Inverse Problems · Numerical Optimization · Physics-Informed ML · Computational Fluid Dynamics · Mechanical Engineering & Design · Robotics & Control Systems
-
-<p align="center">
-  <sub>Banner imagery is illustrative of research and engineering domains.</sub>
-</p>
